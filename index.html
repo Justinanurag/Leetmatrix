@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LeetMetric - LeetCode Stats</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>LeetMetric</h1>
+      <p class="subtitle">Track your LeetCode journey</p>
+    </header>
+
+    <div class="search-section">
+      <label for="user-input" class="sr-only">Enter LeetCode Username</label>
+      <div class="input-group">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Enter LeetCode username..."
+          autocomplete="off"
+        />
+        <button id="search-btn" class="btn-primary">
+          <span class="btn-text">Search</span>
+          <span class="btn-loading">Loading...</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="profile-card" id="profile-card" style="display: none;">
+      <img id="profile-img" src="" alt="Profile" class="profile-img" />
+      <div class="profile-info">
+        <h2 id="profile-username">@username</h2>
+        <p id="profile-name" class="text-muted">Real Name</p>
+      </div>
+    </div>
+
+    <!-- Progress Circles -->
+    <div class="progress-container">
+      <div class="progress-item">
+        <div class="circle easy" id="easy-circle">
+          <div class="circle-inner">
+            <span id="easy-label">0/0</span>
+            <small>Easy</small>
+          </div>
+        </div>
+      </div>
+      <div class="progress-item">
+        <div class="circle medium" id="medium-circle">
+          <div class="circle-inner">
+            <span id="medium-label">0/0</span>
+            <small>Medium</small>
+          </div>
+        </div>
+      </div>
+      <div class="progress-item">
+        <div class="circle hard" id="hard-circle">
+          <div class="circle-inner">
+            <span id="hard-label">0/0</span>
+            <small>Hard</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid" id="stats-cards"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
